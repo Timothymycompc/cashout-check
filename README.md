@@ -42,7 +42,7 @@ careful). It's a small sample so far; more cases are being added.
 
 ## Use it
 
-- Web: https://cashout-check-1021990235790.us-central1.run.app
+- Web: retired Nov 27 with Google Cloud (not rebuilt yet; the code here still runs locally)
 - Telegram: paste a link to the bot; in groups, /check <link>
 - API: `POST /api/check` with `{"input": "<casino link, t.me/bot or wallet>"}`. Free, 30 checks a day per person.
 
